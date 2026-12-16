@@ -1,0 +1,5 @@
+# Dados brutos vêm do Kaggle (CC BY 4.0) e não são versionados.
+dados/bruto/*.csv
+dados/tratado/*
+__pycache__/
+*.pyc
